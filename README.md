@@ -60,7 +60,7 @@
 - 새 Python 가상환경(Python 3.13, pandas 3.1, numpy, scipy, matplotlib, statsmodels)에서 세 노트북을 첫 셀부터 실행: 오류 0건, 결과 파일 28개 생성 (2026-12-12)
 - `data/` 폴더가 없는 새 폴더에서 GitHub 주소만으로 자료를 읽어 세 노트북 실행: 오류 0건, 결과 파일 28개 (2026-12-12)
 - Google Colab: 이미령 실행 확인 (2026-12-13)
-- Windows VS Code 환경: 팀원 확인 필요
+- Windows VS Code 환경: 송서윤 실행 확인
 - 원본 보존: `data/`의 KOSIS 원본 CSV는 읽기만 하며 수정하지 않습니다. Q1 노트북 2절에서 전처리 자료와 원본을 720행 전수 대조합니다.
 
 ## 7. 폴더 구조
